@@ -4,4 +4,4 @@ Aquí encontraras todas las secciones para poder implementar tu proyecto de mane
 
 ## Índice de navegación
 
-[Explicación del proyecto](/Proyecto.md)
+[Explicación del proyecto](/README.md)
